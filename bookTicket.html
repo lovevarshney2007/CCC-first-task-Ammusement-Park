@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventureland Park - Book Tickets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header class="fixed-nav">
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="/images/adventureland-logo.png" class="adventure_logo" alt="logo">
+                </a>
+                <a href="index.html" class="logo_text">Adventureland</a>
+            </div>
+            <ul class="nav_options">
+                <li><a href="index.html"><i class="fas fa-house"></i> Home</a></li>
+                <li><a href="events.html"><i class="fas fa-ticket"></i> Events/Rides</a></li>
+                <li><a href="Gallery.html"><i class="fas fa-images"></i> Gallery</a></li>
+                <li><a href="contactUs.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tickets-container">
+        <div class="booking-form">
+            <h2>Book Your Tickets</h2>
+            <form action="#" method="POST">
+                
+                <div class="form-group">
+                    <label for="ride-select">Select Your Ride/Event:</label>
+                    <select id="ride-select" name="ride" required>
+                        <option value="">-- Choose an attraction --</option>
+                        <option value="megacoaster">The MegaCoaster</option>
+                        <option value="skydrop">Sky Drop Tower</option>
+                        <option value="riverrafts">Raging River Rafts</option>
+                        <option value="skyswinger">The Sky Swinger</option>
+                        <option value="teacups">Twirling Tea Cups</option>
+                        <option value="giantwheel">The Giant Wheel</option>
+                        <option value="parade">Daily Fantasy Parade</option>
+                        <option value="manor">Mystery Manor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="visit-date">Date of Visit:</label>
+                    <input type="date" id="visit-date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time-slot">Preferred Time Slot:</label>
+                    <select id="time-slot" name="time" required>
+                        <option value="">-- Choose a time --</option>
+                        <option value="morning">Morning (9 AM - 1 PM)</option>
+                        <option value="afternoon">Afternoon (1 PM - 5 PM)</option>
+                        <option value="evening">Evening (5 PM - 10 PM)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="adults">Number of Adults (13+):</label>
+                    <input type="number" id="adults" name="adults" min="0" value="1" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="children">Number of Children (3-12):</label>
+                    <input type="number" id="children" name="children" min="0" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Total Price:</label>
+                    <input type="text" id="price" name="price" value="₹0.00" readonly>
+                </div>
+
+                <button type="submit" class="cta-button">Confirm Booking</button>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer_title">Contact Info</h3>
+                <p>📍 Hapur Road , Ghaziabad</p>
+                <p>📞 +91 97200 28781</p>
+                <p>📧 Amusement@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer_title">Timings</h3>
+                <p>Everyday: 9 AM - 10 PM</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer_title">Connect</h3>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+                </div>
+            </div>
+        </div>
+        <p class="footer_content">&copy; 2025 Adventureland Park. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
